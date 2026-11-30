@@ -24,11 +24,11 @@ These are the loose scripts at the repo root. Most of them run on the toy images
 
 ## Lab 4 — Registration and motion tracking
 
-`lab4-image-registration/` aligns a moving image to a fixed one with a rigid transform, and scores each method by the mean landmark distance before and after registration (landmarks are in the `*.csv` files alongside the images in `data/`). Three approaches:
+`lab4-image-registration/` aligns a moving image to a fixed one and scores each method by the mean landmark distance before and after registration (landmarks are in the `*.csv` files alongside the images in `data/`). The two intensity-based methods estimate a rigid transform, and the feature-based one estimates a similarity transform (rotation, translation and uniform scale). Three approaches:
 
 - **`intensity_based_registration_mono.m`** — monomodal, regular-step gradient descent with a mean-squares metric over a 5-level pyramid.
 - **`intensity_based_registration_multi.m`** — multimodal, (1+1) evolutionary optimizer with Mattes mutual information, for images of differing modality where intensities don't match directly.
-- **`feature_based_registration.m`** — detects SIFT keypoints in both images, matches descriptors, and estimates the transform from the matched pairs.
+- **`feature_based_registration.m`** — detects SIFT keypoints in both images, matches descriptors, and estimates a similarity transform from the matched pairs.
 
 `plot_image_and_points.m` is the shared helper for overlaying landmark points (including ones that fall outside the image).
 
