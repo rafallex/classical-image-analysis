@@ -65,4 +65,4 @@ subplot(2,3,6)
 imshow(BW_V)
 title('Value Channel')
 
-colorseg_SV(HSV);
+colorseg_SV(RGB);

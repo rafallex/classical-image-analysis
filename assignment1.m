@@ -1,9 +1,8 @@
-I = imread("images\greytoys.png");
-J = imread("images\greytoys.png")
+I = imread("images/greytoys.png");
+J = imread("images/greytoys.png")
 imhist(J)
 imtool(I)
 h1 = imhist(J);
-sum = cumsum(h);
 num_pixels = int32(round(numel(I) / 256));
 arr = 0:255;
 
